@@ -16,4 +16,4 @@ hello ponytown people stalking me...
 > so sorry if i don't respond right away bc i'm usually scrolling on my phone or drawing w PT up lol,,,
 
 ## DNI:
-- -13, zionists/neutrals, proship/comship/anti-anti, basic DNI
+- -15, zionists/neutrals, proship/comship/anti-anti, basic DNI
