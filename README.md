@@ -10,7 +10,7 @@ hello ponytown people stalking me...
 ## About me
 
 - call me Misfire, Geno or Cyc/Cyclonus
-- slow typed so expect responses to take a bit
+- slow typer so expect responses to take a bit
 - im very anxious, sorry!!!
 - always use she/her on me unless ik you ⋆ (only friends can use neos)
 > so sorry if i don't respond right away bc i'm usually doing something else with PT up...
